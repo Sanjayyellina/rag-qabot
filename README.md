@@ -55,8 +55,6 @@ Below are sample screenshots from the running app:
 
 <img width="1340" height="698" alt="QA_bot" src="https://github.com/user-attachments/assets/04dd5af7-5a4f-4f71-9017-f8f56a4b2f5c" />
 
-<img width="1340" height="698" alt="QA_bot" src="https://github.com/user-attachments/assets/994a575b-18f6-47ee-9784-5a32817d914d" />
-
 
 
 
@@ -71,8 +69,10 @@ Demonstrates practical LLM application beyond simple chatbots
 Showcases retrieval-augmented generation (RAG), a critical skill for AI/ML engineers today
 Integrates multiple modern tools (LangChain, IBM Watsonx, ChromaDB, Gradio)
 Portfolio-ready: shows employers your ability to design, code, and deploy an end-to-end AI solution
+
 ---
 ##  Author
 Abhinav Sanja (sanjayyellina)
 Graduate Student · Business Analytics / Computer Science · Gen AI & Cybersecurity Enthusiast
+
 ---
