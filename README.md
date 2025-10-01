@@ -54,12 +54,13 @@ rag_application.launch(server_name="0.0.0.0", server_port=7860, share=True)
 Upload a PDF & Ask Questions
 Below are sample screenshots from the running app:
 
+<img width="1340" height="698" alt="QA_bot" src="https://github.com/user-attachments/assets/04dd5af7-5a4f-4f71-9017-f8f56a4b2f5c" />
 
 
 
 
 
-📦 Tech Stack
+## Tech Stack
 LangChain: Orchestrates loaders, embeddings, retrievers, and LLMs
 IBM Watsonx.ai: Provides LLMs (Granite, Mistral) and embeddings
 ChromaDB: Vector store for efficient similarity search
@@ -70,6 +71,6 @@ Demonstrates practical LLM application beyond simple chatbots
 Showcases retrieval-augmented generation (RAG), a critical skill for AI/ML engineers today
 Integrates multiple modern tools (LangChain, IBM Watsonx, ChromaDB, Gradio)
 Portfolio-ready: shows employers your ability to design, code, and deploy an end-to-end AI solution
-👤 Author
+##  Author
 Abhinav Sanja (sanjayyellina)
 Graduate Student · Business Analytics / Computer Science · Gen AI & Cybersecurity Enthusiast
